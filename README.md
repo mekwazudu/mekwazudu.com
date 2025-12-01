@@ -1,0 +1,2 @@
+# mekwazudu.com
+Motivating people
